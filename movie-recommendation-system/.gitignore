@@ -1,0 +1,6 @@
+venv/
+Data/*.csv
+models/*.pkl
+__pycache__/
+*.pyc
+.DS_Store
